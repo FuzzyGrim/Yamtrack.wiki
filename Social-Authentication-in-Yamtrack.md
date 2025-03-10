@@ -31,6 +31,13 @@ SOCIAL_PROVIDERS=allauth.socialaccount.providers.openid_connect
 SOCIALACCOUNT_PROVIDERS='{ "openid_connect": { "OAUTH_PKCE_ENABLED": true, "APPS": [ { "provider_id": "authelia", "name": "Authelia", "client_id": "your-client-id", "secret": "your-client-secret", "settings": { "server_url": "https://authelia.yourdomain.com/.well-known/openid-configuration" } } ] } }'
 ```
 
+### Example: GitHub
+
+```
+SOCIAL_PROVIDERS=allauth.socialaccount.providers.github
+SOCIALACCOUNT_PROVIDERS='{ "github": {"SCOPE": ["user", "repo", "read:org"] } }'
+```
+
 ## Provider-Specific Setup
 
 ### OpenID Connect (Authelia, Authentik, Keycloak, etc.)
