@@ -28,14 +28,14 @@ Provider configuration is done through the ```SOCIALACCOUNT_PROVIDERS``` environ
 
 ```
 SOCIAL_PROVIDERS=allauth.socialaccount.providers.openid_connect
-SOCIALACCOUNT_PROVIDERS='{ "openid_connect": { "OAUTH_PKCE_ENABLED": true, "APPS": [ { "provider_id": "authelia", "name": "Authelia", "client_id": "your-client-id", "secret": "your-client-secret", "settings": { "server_url": "https://authelia.yourdomain.com/.well-known/openid-configuration" } } ] } }'
+SOCIALACCOUNT_PROVIDERS={"openid_connect":{"OAUTH_PKCE_ENABLED":true,"APPS":[{"provider_id":"authelia","name":"Authelia","client_id":"your-client-id","secret":"your-client-secret","settings":{"server_url":"https://authelia.yourdomain.com/.well-known/openid-configuration"}}]}}
 ```
 
 ### Example: GitHub
 
 ```
 SOCIAL_PROVIDERS=allauth.socialaccount.providers.github
-SOCIALACCOUNT_PROVIDERS='{ "github": {"SCOPE": ["user", "repo", "read:org"] } }'
+SOCIALACCOUNT_PROVIDERS={"github":{"SCOPE":["user","repo","read:org"]}}
 ```
 
 ## Provider-Specific Setup
@@ -60,7 +60,7 @@ In Authentik:
 2. In YamTrack, configure:
    ```
    SOCIAL_PROVIDERS=allauth.socialaccount.providers.openid_connect
-   SOCIALACCOUNT_PROVIDERS='{ "openid_connect": { "OAUTH_PKCE_ENABLED": true, "APPS": [ { "provider_id": "authentik", "name": "Authentik", "client_id": "<Client ID>", "secret": "<Client Secret>", "settings": { "server_url": "https://authentik.yourdomain.com/application/o/yamtrack/.well-known/openid-configuration" } } ] } }'
+   SOCIALACCOUNT_PROVIDERS={"openid_connect":{"OAUTH_PKCE_ENABLED":true,"APPS":[{"provider_id":"authentik","name":"Authentik","client_id":"<Client ID>","secret":"<Client Secret>","settings":{"server_url":"https://authentik.yourdomain.com/application/o/yamtrack/.well-known/openid-configuration"}}]}}
    ```
 
 ## Connecting Social Accounts to Existing Users
