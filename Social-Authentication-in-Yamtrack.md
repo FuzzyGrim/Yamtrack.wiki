@@ -1,5 +1,3 @@
-# Social Authentication in YamTrack
-
 YamTrack supports a variety of authentication methods through [django-allauth](https://docs.allauth.org/en/dev/socialaccount/providers/index.html), allowing you to integrate with popular social providers and identity management systems.
 
 ## Getting Started
