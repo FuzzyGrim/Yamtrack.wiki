@@ -83,6 +83,14 @@ If you want to use only social authentication and disable the traditional userna
 SOCIALACCOUNT_ONLY=True
 ```
 
+### Redirect Login to SSO
+
+To automatically redirect users from the login page to your SSO provider:
+
+```
+REDIRECT_LOGIN_TO_SSO=True
+```
+
 ### Disable Registration
 
 To prevent new users from registering (useful for private instances):
