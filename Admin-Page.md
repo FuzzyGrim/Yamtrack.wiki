@@ -28,21 +28,12 @@ To log in to the admin interface, you will need an admin account. You can either
    docker compose exec yamtrack python manage.py shell
    ```
 
-2. **Retrieve the User**: 
+2. **Set Admin Privileges**: 
    Find the user you want to promote to admin. Replace ```username``` with the actual username of the user.
 
    ```python
    from django.contrib.auth.models import User
-   user = User.objects.get(username='username')
-   ```
-
-3. **Set Admin Privileges**: 
-   Update the user's ```is_staff``` and ```is_superuser``` attributes to ```True```.
-
-   ```python
-   user.is_staff = True
-   user.is_superuser = True
-   user.save()
+   User.objects.filter(username='username').update(is_staff=True, is_superuser=True)
    ```
 
 ### Creating a New Admin User
