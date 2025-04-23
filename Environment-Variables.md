@@ -1,0 +1,66 @@
+This page outlines the environment variables used in the YamTrack project.
+
+## Media Sources
+
+| Name                            | Notes                                                                                                                                                                                               |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ```TMDB_API```                     | The Movie Database API key for movies and TV shows. A default key is provided.                                                                                                                   |
+| ```TMDB_NSFW```                    | Default to ```False```. Set to ```True``` to include adult content in TV and movie searches.                                                                                                             |
+| ```TMDB_LANG```                    | TMDB metadata language. Uses a language code in ISO 639-1 (e.g., ```en```). For more specific results, a country code in ISO 3166-1 can be added (e.g., ```en-US```).                                   |
+| ```MAL_API```                      | MyAnimeList API key for anime and manga. A default key is provided.                                                                                                                              |
+| ```MAL_NSFW```                     | Default to ```False```. Set to ```True``` to include adult content in anime and manga searches from MyAnimeList.                                                                                         |
+| ```MU_NSFW```                      | Default to ```False```. Set to ```True``` to include adult content in manga searches from MangaUpdates.                                                                                                   |
+| ```IGDB_ID```                      | IGDB API key for games. A default key is provided, but it's recommended to get your own as it has a low rate limit.                                                                               |
+| ```IGDB_SECRET```                  | IGDB API secret for games. A default value is provided, but it's recommended to get your own as it has a low rate limit.                                                                          |
+| ```IGDB_NSFW```                    | Default to ```False```. Set to ```True``` to include adult content in game searches.                                                                                                                     |
+
+## Media Import
+
+| Name                            | Notes                                                                                                                                                                                               |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ```TRAKT_API```                     | Trakt API key, only needed for importing media from Trakt. A default value is provided.                                                                 |
+| ```SIMKL_ID```                     | Simkl API key, only needed for importing media from Simkl. A default key is provided, but you can get one at [Simkl Developer](https://simkl.com/settings/developer/new/custom-search/) if needed. |
+| ```SIMKL_SECRET```                 | Simkl API secret for importing media from Simkl. A default secret is provided, but you can get one at [Simkl Developer](https://simkl.com/settings/developer/new/custom-search/) if needed.       |
+
+## Redis and Django Settings
+
+| Name                            | Notes                                                                                                                                                                                               |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ```REDIS_URL```                    | Default to ```redis://localhost:6379```. Redis is needed for processing background tasks. Set this to your Redis server URL.                                                                          |
+| ```SECRET```                        | [Secret key](https://docs.djangoproject.com/en/stable/ref/settings/#secret-key) used for cryptographic signing. Should be a random string.                                                       |
+| ```URLS```                          | Shortcut to set both the ```CSRF``` and ```ALLOWED_HOSTS``` settings. Comma-separated list of URLs (e.g., ```https://yamtrack.mydomain.com```).                                                             |
+| ```ALLOWED_HOSTS```                | Comma-separated list of host/domain names that this Django site can serve (e.g., ```yamtrack.mydomain.com```). Default to ```*``` for all hosts.                                                        |
+| ```CSRF```                          | Comma-separated list of trusted origins for ```POST``` requests when using reverse proxies (e.g., ```https://yamtrack.mydomain.com```).                                                                  |
+| ```REGISTRATION```                 | Default to ```True```. Set to ```False``` to disable user registration.                                                                                                                                  |
+| ```DEBUG```                         | Default to ```False```. Set to ```True``` for debugging.                                                                                                                                                 |
+| ```ADMIN_ENABLED```                | Default to ```False```. Set to ```True``` to enable the Django admin interface.                                                                                                                          |
+
+## User and System Configuration
+
+| Name                            | Notes                                                                                                                                                                                               |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ```PUID```                          | User ID for the app. Default to ```1000```.                                                                                                                                                           |
+| ```PGID```                          | Group ID for the app. Default to ```1000```.                                                                                                                                                          |
+| ```TZ```                            | Timezone (e.g., ```Europe/Berlin```). Default to ```UTC```.                                                                                                                                               |
+| ```WEB_CONCURRENCY```              | Number of web server processes. Default to ```1```, but it's recommended to have a value of [(2 x num cores) + 1](https://docs.gunicorn.org/en/latest/design.html#how-many-workers).                 |
+| ```SOCIAL_PROVIDERS```             | Comma-separated list of social authentication providers to enable (e.g., ```allauth.socialaccount.providers.openid_connect,allauth.socialaccount.providers.github```).                                 |
+| ```SOCIALACCOUNT_PROVIDERS```      | JSON configuration for social providers. See the [Wiki](https://github.com/FuzzyGrim/Yamtrack/wiki/Social-Authentication-in-Yamtrack) for an OIDC configuration example.                           |
+| ```ACCOUNT_DEFAULT_HTTP_PROTOCOL```| Protocol for social providers. If your ```redirect_uri``` in OIDC config is ```https```, set this to ```https```. Default is determined based on your ```CSRF``` settings.                                       |
+| ```SOCIALACCOUNT_ONLY```           | Default to ```False```. Set to ```True``` to disable local authentication when using social authentication only.                                                                                         |
+| ```REDIRECT_LOGIN_TO_SSO```        | Default to ```False```. Set to ```True``` to automatically redirect (using JavaScript) to the SSO provider when there's only one available. Useful for single sign-on setups.                              |
+
+## Celery Health Check
+
+| Name                            | Notes                                                                                                                                                                                               |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ```HEALTHCHECK_CELERY_PING_TIMEOUT``` | Default to ```1```. Increases the timeout for the health check ping to Celery. This is useful for slow connections.                                                                                     |
+
+## PostgreSQL Environment Variables
+
+| Name        | Notes                                                                                                                                                        |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ```DB_HOST```   | The hostname or IP address of the PostgreSQL server. If not set, SQLite is used as the default database. |
+| ```DB_PORT```   | The port number on which the PostgreSQL server is listening. |
+| ```DB_NAME```   | The name of the database to connect to. |
+| ```DB_USER```   | The username used to authenticate with the PostgreSQL server.|
+| ```DB_PASSWORD``` | The password for the specified user. |
