@@ -32,7 +32,6 @@ To log in to the admin interface, you will need an admin account. You can either
    Find the user you want to promote to admin. Replace ```username``` with the actual username of the user.
 
    ```python
-   from django.contrib.auth.models import User
    User.objects.filter(username='username').update(is_staff=True, is_superuser=True)
    ```
 
@@ -49,8 +48,7 @@ To log in to the admin interface, you will need an admin account. You can either
    Use the following code to create a new user. Replace ```new_username```, ```new_password```, and ```new_email``` with the desired values.
 
    ```python
-   from django.contrib.auth import get_user_model
-   get_user_model().objects.create_user(username='new_username', password='new_password', is_staff=True, is_superuser=True)
+   User.objects.create_user(username='new_username', password='new_password', is_staff=True, is_superuser=True)
    ```
 
 3. **Log In**: 
