@@ -18,7 +18,7 @@ This page outlines the environment variables used in the YamTrack project.
 
 | Name                            | Notes                                                                                                                                                                                               |
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ```TRAKT_API```                     | Trakt API key, only needed for importing media from Trakt. A default value is provided.                                                                 |
+| ```TRAKT_API```                     | Trakt Client ID, only needed for importing media from Trakt. A default value is provided.                                                                 |
 | ```SIMKL_ID```                     | Simkl API key, only needed for importing media from Simkl. A default key is provided, but you can get one at [Simkl Developer](https://simkl.com/settings/developer/new/custom-search/) if needed. |
 | ```SIMKL_SECRET```                 | Simkl API secret for importing media from Simkl. A default secret is provided, but you can get one at [Simkl Developer](https://simkl.com/settings/developer/new/custom-search/) if needed.       |
 
