@@ -55,7 +55,7 @@ This page outlines the environment variables used in the YamTrack project.
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ```HEALTHCHECK_CELERY_PING_TIMEOUT``` | Default to ```1```. Increases the timeout for the health check ping to Celery. This is useful for slow connections.                                                                                     |
 
-## PostgreSQL Environment Variables
+## PostgreSQL Environment Variables (YamTrack Container)
 
 | Name        | Notes                                                                                                                                                        |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -64,3 +64,5 @@ This page outlines the environment variables used in the YamTrack project.
 | ```DB_NAME```   | The name of the database to connect to. |
 | ```DB_USER```   | The username used to authenticate with the PostgreSQL server.|
 | ```DB_PASSWORD``` | The password for the specified user. |
+
+**Note:** Check the example `docker-compose.postgres.yml` in the root directory of the repo for a PostgreSQL configuration example.
