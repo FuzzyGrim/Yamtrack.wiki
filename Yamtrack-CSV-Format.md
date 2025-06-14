@@ -1,4 +1,4 @@
-Use this format to bulk-import media into YamTrack. Every row represents a single media object.
+Use this format to bulk-import media into YamTrack. Every row represents a single media instance.
 
 | Column Title       | Required? | Example Value                                              | Notes |
 |--------------------|-----------|------------------------------------------------------------|-------|
