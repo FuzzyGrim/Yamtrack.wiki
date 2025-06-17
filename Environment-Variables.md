@@ -68,3 +68,25 @@ This page outlines the environment variables used in the YamTrack project.
 | ```DB_PASSWORD``` | The password for the specified user. |
 
 **Note:** Check the example `docker-compose.postgres.yml` in the root directory of the repo for a PostgreSQL configuration example.
+
+## Docker Secrets Support
+
+YamTrack supports reading sensitive configuration values from Docker secrets files. The following environment variables can alternatively be provided as secrets:
+
+| Environment Variable | Secret File Equivalent |
+|----------------------|------------------------|
+| `SECRET` | `SECRET_FILE` |
+| `DB_NAME` | `DB_NAME_FILE` |
+| `DB_USER` | `DB_USER_FILE` |
+| `DB_PASSWORD` | `DB_PASSWORD_FILE` |
+| `TMDB_API` | `TMDB_API_FILE` |
+| `MAL_API` | `MAL_API_FILE` |
+| `IGDB_ID` | `IGDB_ID_FILE` |
+| `IGDB_SECRET` | `IGDB_SECRET_FILE` |
+| `HARDCOVER_API` | `HARDCOVER_API_FILE` |
+| `COMICVINE_API` | `COMICVINE_API_FILE` |
+| `TRAKT_API` | `TRAKT_API_FILE` |
+| `SIMKL_ID` | `SIMKL_ID_FILE` |
+| `SIMKL_SECRET` | `SIMKL_SECRET_FILE` |
+| `SOCIALACCOUNT_PROVIDERS` | `SOCIALACCOUNT_PROVIDERS_FILE` |
+
