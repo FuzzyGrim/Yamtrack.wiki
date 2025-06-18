@@ -35,7 +35,8 @@ This page outlines the environment variables used in the YamTrack project.
 | ```CSRF```                          | Comma-separated list of trusted origins for ```POST``` requests when using reverse proxies (e.g., ```https://yamtrack.mydomain.com```).                                                                  |
 | ```REGISTRATION```                 | Default to ```True```. Set to ```False``` to disable user registration.                                                                                                                                  |
 | ```DEBUG```                         | Default to ```False```. Set to ```True``` for debugging.                                                                                                                                                 |
-| ```ADMIN_ENABLED```                | Default to ```False```. Set to ```True``` to enable the Django admin interface.                                                                                                                          |
+| ```ADMIN_ENABLED```                | Default to ```False```. Set to ```True``` to enable the Django admin interface.                                        |
+| ```TRACK_TIME```                    | Default to ```True```. Set to ```False``` to disable time tracking in Yamtrack.                                                              |
 
 ## User and System Configuration
 
