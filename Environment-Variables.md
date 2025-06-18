@@ -90,3 +90,9 @@ YamTrack supports reading sensitive configuration values from Docker secrets fil
 | `SIMKL_SECRET` | `SIMKL_SECRET_FILE` |
 | `SOCIALACCOUNT_PROVIDERS` | `SOCIALACCOUNT_PROVIDERS_FILE` |
 
+## Host under subpath
+
+| Name                            | Notes                                                                                                                                                                                               |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `BASE_URL`                      | To host YamTrack under a subpath like `https://example.com/yamtrack`, set this to `/yamtrack`, without trailing slash. |
+
