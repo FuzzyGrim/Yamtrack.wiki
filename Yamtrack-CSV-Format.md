@@ -14,5 +14,5 @@ Use this format to bulk-import media into YamTrack. Every row represents a singl
 | notes            | No        | Watched in cinema                                       | Free-text. |
 | start_date       | No        | 2023-01-16 03:56:13+00:00                               | Full ISO-8601 **timestamp with timezone** ```YYYY-MM-DD HH:MM:SS±HH:MM```. |
 | end_date         | No        | 2023-02-10 22:15:00+00:00                               | Same format as ```start_date```. |
-| progress         | No        | 10                                                      | Numeric progress (e.g., chapters, episodes). Ignored for media where progress is not tracked. |
+| progress         | No        | 10                                                      | Numeric progress (e.g., chapters, pages, minutes). Ignored for tv and season because progress is tracked with episode rows. |
 
