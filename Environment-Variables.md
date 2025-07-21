@@ -104,3 +104,16 @@ YamTrack supports reading sensitive configuration values from Docker secrets fil
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `BASE_URL`                      | To host YamTrack under a subpath like `https://example.com/yamtrack`, set this to `/yamtrack`, without trailing slash. |
 
+Based on the GitHub issue discussion, I'll add the ```REQUESTS_CA_BUNDLE``` environment variable to your wiki documentation. This variable allows YamTrack to work with self-hosted authentication providers that use self-signed certificates.
+
+Here's the updated section to add to your wiki:
+
+## Self-signed certificates
+
+| Name                            | Notes                                                                                                                                                                                               |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ```REQUESTS_CA_BUNDLE```           | Path to a custom CA certificate bundle file for SSL verification. Useful for self-hosted authentication providers with self-signed certificates (e.g., ```/etc/ssl/certs/ca-certificates.crt```). This requires the CA certificate to be present in the host's CA bundle.|
+
+
+
+
