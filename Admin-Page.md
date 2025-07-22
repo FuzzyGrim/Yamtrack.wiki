@@ -25,7 +25,7 @@ To log in to the admin interface, you will need an admin account. You can either
    If you are using Docker, you can access the Django shell by running the following command in your terminal:
 
    ```bash
-   docker compose exec yamtrack python manage.py shell
+   docker exec -it yamtrack python manage.py shell
    ```
 
 2. **Set Admin Privileges**: 
@@ -41,7 +41,7 @@ To log in to the admin interface, you will need an admin account. You can either
    As mentioned above, access the Django shell using Docker:
 
    ```bash
-   docker compose yamtrack web python manage.py shell
+   docker exec -it yamtrack python manage.py shell
    ```
 
 2. **Create a New User**: 
