@@ -49,8 +49,10 @@ This page outlines the environment variables used in the YamTrack project.
 | ```SOCIAL_PROVIDERS```             | Comma-separated list of social authentication providers to enable (e.g., ```allauth.socialaccount.providers.openid_connect,allauth.socialaccount.providers.github```).                                 |
 | ```SOCIALACCOUNT_PROVIDERS```      | JSON configuration for social providers. See the [Wiki](https://github.com/FuzzyGrim/Yamtrack/wiki/Social-Authentication-in-Yamtrack) for an OIDC configuration example.                           |
 | ```ACCOUNT_DEFAULT_HTTP_PROTOCOL```| Protocol for social providers. If your ```redirect_uri``` in OIDC config is ```https```, set this to ```https```. Default is determined based on your ```CSRF``` settings.                                       |
+| ```ACCOUNT_LOGOUT_REDIRECT_URL```  | Absolute URL to redirect users after logout. Useful for OpenID Connect providers to ensure complete logout from the external authentication provider. |
 | ```SOCIALACCOUNT_ONLY```           | Default to ```False```. Set to ```True``` to disable local authentication when using social authentication only.                                                                                         |
 | ```REDIRECT_LOGIN_TO_SSO```        | Default to ```False```. Set to ```True``` to automatically redirect (using JavaScript) to the SSO provider when there's only one available. Useful for single sign-on setups.                              |
+
 
 ## Celery Health Check
 
