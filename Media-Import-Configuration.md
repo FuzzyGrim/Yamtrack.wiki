@@ -1,0 +1,60 @@
+Most media import sources can be used directly by entering your username without any additional configuration. This guide covers only those services that may require special setup for certain scenarios.
+
+## Trakt
+
+### Public Profile Import
+
+If you have a public Trakt profile, you can import your media by simply entering your public username.
+
+**Optional Configuration:**
+
+| Environment Variable | Description |
+| -------------------- | ----------- |
+| `TRAKT_API` | Your Trakt Client ID. A default value is provided, but you may want to use your own if you encounter rate limit issues. |
+
+### Private Profile Import (OAuth)
+
+For private Trakt profiles, you'll need to set up OAuth authentication:
+
+1. Create a Trakt application at [Trakt API Apps](https://trakt.tv/oauth/applications)
+2. Set the **Redirect URI** to: `https://your_domain.com/import/trakt/private`
+3. Configure the following environment variables:
+
+| Environment Variable | Description |
+| -------------------- | ----------- |
+| `TRAKT_API` | Your Trakt Client ID |
+| `TRAKT_API_SECRET` | Your Trakt Client Secret |
+
+---
+
+## Simkl
+
+### Configuration
+
+| Environment Variable | Description |
+| -------------------- | ----------- |
+| `SIMKL_ID` | Simkl API key for importing media. A default key is provided, but you can obtain your own at [Simkl Developer](https://simkl.com/settings/developer/). |
+| `SIMKL_SECRET` | Simkl API secret for importing media. A default secret is provided, but you can obtain your own at [Simkl Developer](https://simkl.com/settings/developer/). |
+
+---
+
+## AniList
+
+### Public Profile Import
+
+If you have a public AniList profile, you can import your media by simply entering your username.
+
+### Private Profile Import (OAuth)
+
+For private AniList profiles, you'll need to set up OAuth authentication:
+
+1. Go to https://anilist.co/settings/developer and create a new application
+2. Set the **Redirect URI** to: `https://your_domain.com/import/anilist/private`
+3. Configure the following environment variables:
+
+| Environment Variable | Description |
+| -------------------- | ----------- |
+| `ANILIST_ID` | Your AniList Client ID |
+| `ANILIST_SECRET` | Your AniList Client Secret |
+
+*AniList OAuth setup instructions provided by [@CrazyTim71](https://github.com/CrazyTim71)*
