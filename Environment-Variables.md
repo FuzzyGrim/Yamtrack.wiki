@@ -18,11 +18,7 @@ This page outlines the environment variables used in the YamTrack project.
 
 ## Media Import
 
-| Name                            | Notes                                                                                                                                                                                               |
-| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ```TRAKT_API```                     | Trakt Client ID, only needed for importing media from Trakt. A default value is provided.                                                                 |
-| ```SIMKL_ID```                     | Simkl API key, only needed for importing media from Simkl. A default key is provided, but you can get one at [Simkl Developer](https://simkl.com/settings/developer/new/custom-search/) if needed. |
-| ```SIMKL_SECRET```                 | Simkl API secret for importing media from Simkl. A default secret is provided, but you can get one at [Simkl Developer](https://simkl.com/settings/developer/new/custom-search/) if needed.       |
+See https://github.com/FuzzyGrim/Yamtrack/wiki/Media-Import-Configuration.
 
 ## Redis and Django Settings
 
