@@ -57,4 +57,22 @@ For private AniList profiles, you'll need to set up OAuth authentication:
 | `ANILIST_ID` | Your AniList Client ID |
 | `ANILIST_SECRET` | Your AniList Client Secret |
 
-*AniList OAuth setup instructions provided by [@CrazyTim71](https://github.com/CrazyTim71)*
+
+## Steam
+
+### Configuration
+
+Steam import requires a Steam API key and your Steam ID 64.
+
+1. Get your Steam API key at https://steamcommunity.com/dev/apikey
+2. Configure the following environment variable:
+
+| Environment Variable | Description |
+| -------------------- | ----------- |
+| `STEAM_API_KEY` | Your Steam API key |
+
+### Import Requirements
+
+- **Steam ID 64**: Instead of your Steam username, you must provide your Steam ID 64. You can find it on your Steam account details page under your username.
+- **Profile Visibility**: Your Steam profile must be public if the API key you are using is not linked to the Steam ID you are requesting.
+
