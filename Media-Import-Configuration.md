@@ -1,4 +1,4 @@
-Most media import sources can be used directly by entering your username without any additional configuration. This guide covers only those services that may require special setup for certain scenarios.
+Most media import sources can be used directly by entering your username or importing via CSV without any additional configuration. This guide covers only those services that may require special setup for certain scenarios.
 
 ## Trakt
 
