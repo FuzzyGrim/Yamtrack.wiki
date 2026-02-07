@@ -44,6 +44,7 @@ SOCIALACCOUNT_PROVIDERS={"github":{"SCOPE":["user","repo","read:org"]}}
    - Set the redirect URI to: ```https://yamtrack.yourdomain.com/accounts/oidc/[provider_id]/login/callback/```
    - Replace ```[provider_id]``` with the value you set in the ```provider_id``` field in your configuration
    - For example: ```https://yamtrack.yourdomain.com/accounts/oidc/authelia/login/callback/```
+   - Set `token_endpoint_auth_method` to `client_secret_post`.
 
 2. Configure YamTrack with the client ID and secret from your provider
 
