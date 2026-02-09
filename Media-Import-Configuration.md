@@ -31,6 +31,8 @@ For private Trakt profiles, you'll need to set up OAuth authentication:
 
 ## Simkl
 
+Create a SIMKL application: https://simkl.com/settings/developer/new/custom-search/
+
 ### Configuration
 
 | Environment Variable | Description |
