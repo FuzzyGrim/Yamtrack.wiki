@@ -1,1 +1,1 @@
-Welcome to the Yamtrack wiki!
+See https://fuzzygrim.github.io/Yamtrack/
